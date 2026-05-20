@@ -1,0 +1,96 @@
+name: Bug report
+description: Meld een reproduceerbaar probleem of regressie.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Dank voor het melden van dit probleem.
+
+        Vul deze template zo concreet mogelijk in. Hoe beter de reproductie en impact zijn beschreven, hoe sneller het issue opgepakt kan worden.
+  - type: textarea
+    id: summary
+    attributes:
+      label: Samenvatting
+      description: Beschrijf kort wat er misgaat.
+      placeholder: Bij het opslaan van een nieuw record eindigt de actie in een 500-fout.
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Ernst / impact
+      description: Kies de impact van dit probleem.
+      options:
+        - Blokkerend - kernfunctionaliteit werkt niet
+        - Hoog - belangrijke functionaliteit is ernstig beperkt
+        - Middel - er is een workaround, maar het probleem is hinderlijk
+        - Laag - cosmetisch of beperkt effect
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Stappen om te reproduceren
+      description: Geef een zo exact mogelijke reproductie.
+      placeholder: |
+        1. Ga naar ...
+        2. Klik op ...
+        3. Vul ... in
+        4. Zie foutmelding ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Verwacht gedrag
+      placeholder: Het record wordt opgeslagen en er verschijnt een succesmelding.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Huidig gedrag
+      placeholder: De pagina blijft laden en retourneert daarna een 500-fout.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Impact en scope
+      description: Beschrijf wie of wat wordt geraakt.
+      placeholder: Betreft alle gebruikers in productie die nieuwe records aanmaken via het adminscherm.
+    validations:
+      required: false
+  - type: textarea
+    id: environment
+    attributes:
+      label: Omgeving
+      description: Vermeld relevante context zoals browser, OS, app-versie, branch, commit of omgeving.
+      placeholder: |
+        - Omgeving: productie / staging / lokaal
+        - Browser / device:
+        - OS:
+        - Versie / commit:
+    validations:
+      required: false
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs, screenshots of extra context
+      description: Voeg foutmeldingen, stacktraces of visuele context toe.
+      render: shell
+      placeholder: Plak hier relevante logs of foutmeldingen.
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Controlelijst
+      options:
+        - label: Ik heb gecontroleerd dat dit probleem niet al in bestaande issues is gemeld.
+          required: true
+        - label: Ik heb voldoende informatie toegevoegd om het probleem reproduceerbaar te maken.
+          required: true

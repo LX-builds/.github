@@ -1,0 +1,92 @@
+name: Feature request
+description: Dien een voorstel in voor nieuwe functionaliteit of een verbetering.
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gebruik deze template voor nieuwe functionaliteit, UX-verbeteringen of procesoptimalisaties.
+
+        Focus op het probleem, de gewenste uitkomst en eventuele randvoorwaarden. Dat maakt beoordeling en uitvoering aanzienlijk eenvoudiger.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Probleem of behoefte
+      description: Welk probleem moet worden opgelost?
+      placeholder: Gebruikers kunnen bestaande exportinstellingen niet opslaan, waardoor ze dezelfde configuratie telkens opnieuw moeten invoeren.
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Gewenste oplossing
+      description: Beschrijf wat je idealiter wilt zien.
+      placeholder: Voeg de mogelijkheid toe om exportinstellingen als preset op te slaan en later opnieuw te gebruiken.
+    validations:
+      required: true
+  - type: textarea
+    id: value
+    attributes:
+      label: Verwachte waarde
+      description: Wat levert deze wijziging op voor gebruikers of het team?
+      placeholder: Minder repetitief werk, minder fouten in exports en snellere uitvoering van terugkerende taken.
+    validations:
+      required: true
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Prioriteit
+      description: Geef een inschatting van de wenselijkheid.
+      options:
+        - Hoog - belangrijk op korte termijn
+        - Middel - waardevol, maar niet urgent
+        - Laag - nice to have
+    validations:
+      required: true
+  - type: textarea
+    id: audience
+    attributes:
+      label: Doelgroep / use case
+      description: Voor wie is dit bedoeld en in welke situatie?
+      placeholder: Operations-medewerkers die dagelijks rapporten exporteren vanuit het beheerscherm.
+    validations:
+      required: false
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatieven of workarounds
+      description: Welke alternatieven zijn overwogen?
+      placeholder: Op dit moment bewaren gebruikers instellingen handmatig buiten het systeem, bijvoorbeeld in notities of screenshots.
+    validations:
+      required: false
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Aanvullende uitwerking
+      description: Optioneel: acceptance criteria, UX-idee, technische randvoorwaarden of implementatiesuggesties.
+      placeholder: |
+        Mogelijke acceptance criteria:
+        - Gebruiker kan preset opslaan
+        - Gebruiker kan preset hergebruiken
+        - Gebruiker kan preset verwijderen of hernoemen
+    validations:
+      required: false
+  - type: textarea
+    id: context
+    attributes:
+      label: Extra context
+      description: Voeg mockups, voorbeelden, referenties of relevante achtergrond toe.
+      placeholder: Links naar voorbeelden, screenshots of relevante discussies.
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Controlelijst
+      options:
+        - label: Ik heb gecontroleerd dat dit voorstel niet al in bestaande issues is ingediend.
+          required: true
+        - label: Ik heb het probleem en de gewenste uitkomst concreet beschreven.
+          required: true

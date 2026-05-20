@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Vraag of algemene discussie
+    url: https://github.com/OWNER/REPO/discussions
+    about: Gebruik GitHub Discussions voor vragen, ideeen of algemene afstemming.
+  - name: Security melding
+    url: https://github.com/OWNER/REPO/security/advisories/new
+    about: Meld beveiligingsproblemen niet publiek via issues, maar via het security-advisory kanaal.
